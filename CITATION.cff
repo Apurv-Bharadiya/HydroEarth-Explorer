@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use HydroEarth-Explorer in your research, teaching, or watershed analysis, please cite it as below."
+title: "HydroEarth-Explorer: Public Google Earth Engine Watershed & Flood Intelligence Web App"
+version: 1.0.0
+date-released: 2026-12-09
+url: "https://github.com/Apurv-Bharadiya/HydroEarth-Explorer"
+authors:
+  - family-names: "Bharadiya"
+    given-names: "Apurv"
+    orcid: "https://orcid.org/0009-0009-1556-0899"
+    affiliation: "L.D. College of Engineering, Ahmedabad"
+keywords:
+  - Google Earth Engine
+  - Sentinel-1 SAR
+  - CHIRPS Rainfall
+  - HydroBASINS
+  - Flood Mapping
+  - Water Resources Engineering
+license: MIT
