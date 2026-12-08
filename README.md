@@ -8,6 +8,8 @@
   <a href="https://apurv44-wre.projects.earthengine.app/view/hydroearth-explorer"><img src="https://img.shields.io/static/v1?label=Live%20GEE%20App&message=Launch%20HydroEarth-Explorer&color=1d4ed8&logo=googleearthengine&logoColor=white" alt="Launch Live GEE App" /></a>
   <a href="https://github.com/Apurv-Bharadiya/HydroEarth-Explorer/blob/main/LICENSE"><img src="https://img.shields.io/static/v1?label=License&message=MIT&color=blue" alt="MIT License" /></a>
   <a href="https://github.com/Apurv-Bharadiya/HydroEarth-Explorer/blob/main/CITATION.cff"><img src="https://img.shields.io/static/v1?label=Citation&message=CITATION.cff&color=A6CE39" alt="Citation Ready" /></a>
+  <a href="https://doi.org/10.5281/zenodo.24988716"><img src="https://zenodo.org/badge/github/1489109776.svg" alt="DOI"></a>
+
 </p>
 
 **[Launch Live Web App (No Login Required)](https://apurv44-wre.projects.earthengine.app/view/hydroearth-explorer)** · [Capabilities](#key-capabilities) · [Public Datasets](#public-earth-engine-datasets) · [Architecture](#processing-architecture) · [Run in GEE](#run-or-customize-in-gee) · [Citation](#citation)
